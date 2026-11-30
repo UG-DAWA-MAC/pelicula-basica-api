@@ -1,0 +1,20 @@
+@PeliculaBasicaApi_HostAddress = http://localhost:5004
+
+GET {{PeliculaBasicaApi_HostAddress}}/api/peliculas
+Accept: application/json
+
+###
+
+GET {{PeliculaBasicaApi_HostAddress}}/api/peliculas/1
+Accept: application/json
+
+###
+
+POST {{PeliculaBasicaApi_HostAddress}}/api/peliculas
+Content-Type: application/json
+
+{
+  "titulo": "Dune",
+  "director": "Denis Villeneuve",
+  "disponible": true
+}
